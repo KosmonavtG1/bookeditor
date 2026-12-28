@@ -2,8 +2,8 @@
 // 1) хранит файлы самого приложения и отдаёт их без сети — поэтому страницу можно перезагружать в поезде;
 // 2) отдаёт картинки вселенной из базы браузера по тому же адресу, по которому на компьютере их отдаёт сервер.
 // Список файлов и номер сборки подставляет scripts/phoneBuild.ts.
-const SHELL_VERSION = 'a471cd467126'
-const SHELL_FILES = ["apple-touch-icon.png","assets/index-CUFPcRCy.css","assets/index-CYO5R-NL.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
+const SHELL_VERSION = '4ce95f4f73b3'
+const SHELL_FILES = ["apple-touch-icon.png","assets/index-LsdZZdst.js","assets/index-mg6oBgId.css","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
 const CACHE_NAME = 'bookeditor-shell-' + SHELL_VERSION
 const CACHE_PREFIX = 'bookeditor-shell-'
 const START_PAGE = 'index.html'
